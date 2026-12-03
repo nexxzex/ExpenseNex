@@ -1,13 +1,24 @@
 # ExpenseNex
-Expense, savings goal and owe tracker for Android.
 
-## Build the debug APK on GitHub
-1. Upload these files to a repository (keep `settings.gradle` at the top level).
-2. Make sure `.github/workflows/build.yml` exists.
-3. Open **Actions > Build APK > Run workflow**.
-4. Download **ExpenseNex-apk** from the finished run and unzip it.
+A simple, friendly expense tracker for Android.
 
-## Build on a computer
-Open the folder in Android Studio and choose **Build > Build APK(s)**.
+## Features
+•  📊 Weekly, monthly and yearly expense views
+•  🍔 Categories with icons and gradient tiles, all editable
+•  🎯 Savings goals with a reason and a history of where the money came from
+•  🤝 Owe tracker for money to receive and money to pay
+•  ⚖️ Saved vs spent ratio
+•  💰 Overall and per-category budgets
+•  🎨 Auto, light, dark and black themes
+•  ✨ Daily motivational lines
+•  📱 Data stays on your phone in the Android app
 
-Made by - Nexxzex (NexModz) · [GitHub](https://github.com/nexxzex) · [Instagram](https://instagram.com/nexx.codes)
+## Build the debug APK
+1. Open *Actions → Build APK → Run workflow*.
+2. Download *ExpenseNex-apk* from the finished run.
+3. Unzip it and install app-debug.apk.
+
+## Connect
+[GitHub](https://github.com/nexxzex) · [Instagram](https://instagram.com/nexx.codes)
+
+Made by - Nexxzex (NexModz)
