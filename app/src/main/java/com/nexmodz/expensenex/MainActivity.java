@@ -10,10 +10,18 @@ import android.webkit.WebView;
 import android.webkit.WebViewClient;
 
 public class MainActivity extends Activity {
+    private WebView web;
+
+    @Override
+    public void onBackPressed() {
+        web.evaluateJavascript("(function(){var d=document.querySelector('dialog[open]:not([data-req])');if(d){d.close();return true}return false})()",
+            closed -> { if (!"true".equals(closed)) finish(); });
+    }
+
     @Override
     protected void onCreate(Bundle state) {
         super.onCreate(state);
-        WebView web = new WebView(this);
+        web = new WebView(this);
         WebSettings s = web.getSettings();
         s.setJavaScriptEnabled(true);
         s.setDomStorageEnabled(true);
